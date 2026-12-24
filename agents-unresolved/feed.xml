@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Agents, Unresolved</title>
+    <link>https://ajmcastro.github.io/podcasts/agents-unresolved/</link>
+    <atom:link href="https://ajmcastro.github.io/podcasts/agents-unresolved/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A weekly podcast on the unsolved problems of agentic AI: memory, coordination between agents, distributed coordination with no central controller, evaluation, safety and security, scalability, and integration with complex systems. Hosted by Tony and Alex, for researchers and engineers who build with agents — one open problem per episode, treated honestly.</description>
+    <language>en</language>
+    <copyright>© 2026 Antonio de Castro</copyright>
+    <lastBuildDate>Tue, 22 Dec 2026 22:45:52 +0000</lastBuildDate>
+    <itunes:author>Antonio de Castro</itunes:author>
+    <itunes:owner>
+      <itunes:name>Antonio de Castro</itunes:name>
+      <itunes:email>frisky.antonio@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Technology"/>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://ajmcastro.github.io/podcasts/agents-unresolved/cover.jpg"/>
+    <image>
+      <url>https://ajmcastro.github.io/podcasts/agents-unresolved/cover.jpg</url>
+      <title>Agents, Unresolved</title>
+      <link>https://ajmcastro.github.io/podcasts/agents-unresolved/</link>
+    </image>
+    <item>
+      <title>The Map: Agentic AI's Unsolved Problems</title>
+      <description>Tony and Alex launch Agents, Unresolved with a map of agentic AI's open problems: memory, coordination between agents, distributed coordination with no central controller, evaluation, safety and security, scalability, and integration with complex existing systems — what makes each one hard, and what is at stake academically and industrially.</description>
+      <pubDate>Tue, 22 Dec 2026 22:45:52 +0000</pubDate>
+      <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/agents-unresolved/episodes/the-map-agentic-ais-unsolved-problems-2026-12-22.mp3</guid>
+      <enclosure url="https://ajmcastro.github.io/podcasts/agents-unresolved/episodes/the-map-agentic-ais-unsolved-problems-2026-12-22.mp3" length="16389188" type="audio/mpeg"/>
+      <itunes:duration>19:29</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
