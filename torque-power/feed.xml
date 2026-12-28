@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Torque &amp; Power</title>
+    <link>https://ajmcastro.github.io/podcasts/torque-power/</link>
+    <atom:link href="https://ajmcastro.github.io/podcasts/torque-power/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>How car engines really work: petrol and diesel, naturally aspirated and turbocharged, torque, horsepower and efficiency — explained from first principles and grounded in real cars: a Mazda MX-5 1.5 Skyactiv-G, a CX-5 2.5 e-Skyactiv G, a CX-60 3.3 e-Skyactiv D and a Škoda Kodiaq 2.0 TDI. Marcus explains; Clara asks the owner's real questions. One engine concept per episode, treated honestly, with the numbers shown.</description>
+    <language>en</language>
+    <copyright>© 2026 Antonio de Castro</copyright>
+    <lastBuildDate>Mon, 28 Dec 2026 22:22:56 +0000</lastBuildDate>
+    <itunes:author>Antonio de Castro</itunes:author>
+    <itunes:owner>
+      <itunes:name>Antonio de Castro</itunes:name>
+      <itunes:email>frisky.antonio@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Technology"/>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://ajmcastro.github.io/podcasts/torque-power/cover.jpg"/>
+    <image>
+      <url>https://ajmcastro.github.io/podcasts/torque-power/cover.jpg</url>
+      <title>Torque &amp; Power</title>
+      <link>https://ajmcastro.github.io/podcasts/torque-power/</link>
+    </image>
+    <item>
+      <title>Inside an Engine: Turning Fire into Motion</title>
+      <description>The pilot: what actually happens inside a car engine. The four-stroke cycle in order — intake, compression, power, exhaust — and why each cylinder fires only once every two revolutions; how combustion pressure becomes force on a piston, then torque on a crankshaft; why the output is rotation at all. Marcus and Clara introduce the series' four case-study cars — a Mazda MX-5 1.5 Skyactiv-G, a CX-5 2.5 e-Skyactiv G, a CX-60 3.3 diesel and a Škoda Kodiaq 2.0 TDI — and the questions the season will answer.</description>
+      <pubDate>Mon, 28 Dec 2026 22:22:56 +0000</pubDate>
+      <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/torque-power/episodes/inside-an-engine-turning-fire-into-motion-2026-12-28.mp3</guid>
+      <enclosure url="https://ajmcastro.github.io/podcasts/torque-power/episodes/inside-an-engine-turning-fire-into-motion-2026-12-28.mp3" length="14704484" type="audio/mpeg"/>
+      <itunes:duration>30:35</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
