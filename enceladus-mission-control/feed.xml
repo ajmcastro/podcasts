@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Enceladus Mission Control</title>
+    <link>https://ajmcastro.github.io/podcasts/enceladus-mission-control/</link>
+    <atom:link href="https://ajmcastro.github.io/podcasts/enceladus-mission-control/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>A rover operations mission on Enceladus, Saturn's ocean moon — lived from inside the mission control room. Each week, Antonio de Castro and his science and flight-operations co-hosts run a working rover mission on the south-polar ice, using Antonio's own Enceladus Mission Control Center simulation as the mission's ground truth: digital-twin rovers, autonomous planning and fault protection, communications delayed by over an hour each way, and a living ice world of erupting vents and spreading fractures. From Earth-side preparation and rehearsal to daily surface operations, autonomous science decisions and the samples that eventually come home — every mechanism is real, running code from the open-source project, explained by the person who built it.</description>
+    <language>en</language>
+    <copyright>© 2026 Antonio de Castro</copyright>
+    <lastBuildDate>Tue, 29 Dec 2026 08:40:00 +0000</lastBuildDate>
+    <itunes:author>Antonio de Castro</itunes:author>
+    <itunes:owner>
+      <itunes:name>Antonio de Castro</itunes:name>
+      <itunes:email>frisky.antonio@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Science"/>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://ajmcastro.github.io/podcasts/enceladus-mission-control/cover.jpg"/>
+    <image>
+      <url>https://ajmcastro.github.io/podcasts/enceladus-mission-control/cover.jpg</url>
+      <title>Enceladus Mission Control</title>
+      <link>https://ajmcastro.github.io/podcasts/enceladus-mission-control/</link>
+    </image>
+    <item>
+      <title>Why Enceladus, Why Rovers, Why Autonomy?</title>
+      <description>The pilot: the mission and the moon. Enceladus hides a global ocean under its ice, vented into space through the south-polar tiger stripes — and it sits more than 80 light-minutes from Earth, so no rover there can be driven like a car. Antonio, Science and Flight open in the ops room during a rehearsal gone wrong, then work the real problem: communication windows, the uplink queue, and which decisions a rover may take alone. Introducing the ground system — digital twins, planners, fault protection and the shared hazard map — and the layered-autonomy question the whole mission turns on.</description>
+      <pubDate>Tue, 29 Dec 2026 08:40:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/enceladus-mission-control/episodes/why-enceladus-why-rovers-why-autonomy-2026-12-29.mp3</guid>
+      <enclosure url="https://ajmcastro.github.io/podcasts/enceladus-mission-control/episodes/why-enceladus-why-rovers-why-autonomy-2026-12-29.mp3" length="13882340" type="audio/mpeg"/>
+      <itunes:duration>28:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>

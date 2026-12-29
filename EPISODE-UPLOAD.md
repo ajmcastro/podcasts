@@ -12,6 +12,7 @@ new item in the show's `feed.xml`.
    - Conscious Machines → `conscious-machines/episodes/<filename>.mp3`
    - Agents, Unresolved → `agents-unresolved/episodes/<filename>.mp3`
    - Torque & Power → `torque-power/episodes/<filename>.mp3`
+   - Enceladus Mission Control → `enceladus-mission-control/episodes/<filename>.mp3`
 3. Either way works:
    - **Web UI:** open the folder above → **Add file → Upload files** → drop the
      MP3 → **Commit changes**.
