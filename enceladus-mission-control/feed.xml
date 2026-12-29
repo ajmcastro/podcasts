@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
-     xmlns:atom="http://www.w3.org/2005/Atom">
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:podcast="https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/1.0.md">
   <channel>
     <title>Enceladus Mission Control</title>
     <link>https://ajmcastro.github.io/podcasts/enceladus-mission-control/</link>
@@ -30,6 +31,7 @@
       <pubDate>Tue, 29 Dec 2026 08:40:00 +0000</pubDate>
       <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/enceladus-mission-control/episodes/why-enceladus-why-rovers-why-autonomy-2026-12-29.mp3</guid>
       <enclosure url="https://ajmcastro.github.io/podcasts/enceladus-mission-control/episodes/why-enceladus-why-rovers-why-autonomy-2026-12-29.mp3" length="13882340" type="audio/mpeg"/>
+      <podcast:transcript url="https://ajmcastro.github.io/podcasts/enceladus-mission-control/transcripts/why-enceladus-why-rovers-why-autonomy-2026-12-29.txt" type="text/plain" language="en" rel="captions"/>
       <itunes:duration>28:52</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>1</itunes:episode>

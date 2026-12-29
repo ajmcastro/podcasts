@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
-     xmlns:atom="http://www.w3.org/2005/Atom">
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:podcast="https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/1.0.md">
   <channel>
     <title>Conscious Machines</title>
     <link>https://ajmcastro.github.io/podcasts/conscious-machines/</link>
@@ -30,6 +31,7 @@
       <pubDate>Wed, 23 Dec 2026 08:06:31 +0000</pubDate>
       <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/conscious-machines/episodes/if-a-machine-said-it-was-conscious-would-you-believe-it-2026-12-23.mp3</guid>
       <enclosure url="https://ajmcastro.github.io/podcasts/conscious-machines/episodes/if-a-machine-said-it-was-conscious-would-you-believe-it-2026-12-23.mp3" length="16490660" type="audio/mpeg"/>
+      <podcast:transcript url="https://ajmcastro.github.io/podcasts/conscious-machines/transcripts/if-a-machine-said-it-was-conscious-would-you-believe-it-2026-12-23.txt" type="text/plain" language="en" rel="captions"/>
       <itunes:duration>19:36</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>4</itunes:episode>
@@ -41,6 +43,7 @@
       <pubDate>Fri, 18 Dec 2026 19:18:26 +0000</pubDate>
       <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/conscious-machines/episodes/can-a-thousand-ai-agents-discover-new-biology-2026-12-18.mp3</guid>
       <enclosure url="https://ajmcastro.github.io/podcasts/conscious-machines/episodes/can-a-thousand-ai-agents-discover-new-biology-2026-12-18.mp3" length="14829140" type="audio/mpeg"/>
+      <podcast:transcript url="https://ajmcastro.github.io/podcasts/conscious-machines/transcripts/can-a-thousand-ai-agents-discover-new-biology-2026-12-18.txt" type="text/plain" language="en" rel="captions"/>
       <itunes:duration>17:37</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>3</itunes:episode>
@@ -52,6 +55,7 @@
       <pubDate>Thu, 17 Dec 2026 08:02:56 +0000</pubDate>
       <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/conscious-machines/episodes/the-stage-inside-the-machine-what-is-a-global-workspace-2026-12-17.mp3</guid>
       <enclosure url="https://ajmcastro.github.io/podcasts/conscious-machines/episodes/the-stage-inside-the-machine-what-is-a-global-workspace-2026-12-17.mp3" length="15125492" type="audio/mpeg"/>
+      <podcast:transcript url="https://ajmcastro.github.io/podcasts/conscious-machines/transcripts/the-stage-inside-the-machine-what-is-a-global-workspace-2026-12-17.txt" type="text/plain" language="en" rel="captions"/>
       <itunes:duration>17:58</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>2</itunes:episode>
@@ -63,6 +67,7 @@
       <pubDate>Wed, 16 Dec 2026 18:59:32 +0000</pubDate>
       <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/conscious-machines/episodes/does-an-agi-need-to-be-conscious-to-be-intelligent-2026-12-16.mp3</guid>
       <enclosure url="https://ajmcastro.github.io/podcasts/conscious-machines/episodes/does-an-agi-need-to-be-conscious-to-be-intelligent-2026-12-16.mp3" length="5717732" type="audio/mpeg"/>
+      <podcast:transcript url="https://ajmcastro.github.io/podcasts/conscious-machines/transcripts/does-an-agi-need-to-be-conscious-to-be-intelligent-2026-12-16.txt" type="text/plain" language="en" rel="captions"/>
       <itunes:duration>05:56</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>1</itunes:episode>

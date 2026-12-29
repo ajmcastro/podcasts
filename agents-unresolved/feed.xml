@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
-     xmlns:atom="http://www.w3.org/2005/Atom">
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:podcast="https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/1.0.md">
   <channel>
     <title>Agents, Unresolved</title>
     <link>https://ajmcastro.github.io/podcasts/agents-unresolved/</link>
@@ -30,6 +31,7 @@
       <pubDate>Sun, 27 Dec 2026 08:23:10 +0000</pubDate>
       <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/agents-unresolved/episodes/what-should-an-agent-remember-2026-12-27.mp3</guid>
       <enclosure url="https://ajmcastro.github.io/podcasts/agents-unresolved/episodes/what-should-an-agent-remember-2026-12-27.mp3" length="14877284" type="audio/mpeg"/>
+      <podcast:transcript url="https://ajmcastro.github.io/podcasts/agents-unresolved/transcripts/what-should-an-agent-remember-2026-12-27.txt" type="text/plain" language="en" rel="captions"/>
       <itunes:duration>20:38</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>2</itunes:episode>
@@ -41,6 +43,7 @@
       <pubDate>Tue, 22 Dec 2026 22:45:52 +0000</pubDate>
       <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/agents-unresolved/episodes/the-map-agentic-ais-unsolved-problems-2026-12-22.mp3</guid>
       <enclosure url="https://ajmcastro.github.io/podcasts/agents-unresolved/episodes/the-map-agentic-ais-unsolved-problems-2026-12-22.mp3" length="16389188" type="audio/mpeg"/>
+      <podcast:transcript url="https://ajmcastro.github.io/podcasts/agents-unresolved/transcripts/the-map-agentic-ais-unsolved-problems-2026-12-22.txt" type="text/plain" language="en" rel="captions"/>
       <itunes:duration>19:29</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>1</itunes:episode>

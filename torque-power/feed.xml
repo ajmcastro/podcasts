@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
-     xmlns:atom="http://www.w3.org/2005/Atom">
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:podcast="https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/1.0.md">
   <channel>
     <title>Torque &amp; Power</title>
     <link>https://ajmcastro.github.io/podcasts/torque-power/</link>
@@ -30,6 +31,7 @@
       <pubDate>Mon, 28 Dec 2026 22:22:56 +0000</pubDate>
       <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/torque-power/episodes/inside-an-engine-turning-fire-into-motion-2026-12-28.mp3</guid>
       <enclosure url="https://ajmcastro.github.io/podcasts/torque-power/episodes/inside-an-engine-turning-fire-into-motion-2026-12-28.mp3" length="14704484" type="audio/mpeg"/>
+      <podcast:transcript url="https://ajmcastro.github.io/podcasts/torque-power/transcripts/inside-an-engine-turning-fire-into-motion-2026-12-28.txt" type="text/plain" language="en" rel="captions"/>
       <itunes:duration>30:35</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:episode>1</itunes:episode>
