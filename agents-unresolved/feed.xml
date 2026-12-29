@@ -9,7 +9,7 @@
     <atom:link href="https://ajmcastro.github.io/podcasts/agents-unresolved/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A weekly podcast on the unsolved problems of agentic AI: memory, coordination between agents, distributed coordination with no central controller, evaluation, safety and security, scalability, and integration with complex systems. Hosted by Tony and Alex, for researchers and engineers who build with agents — one open problem per episode, treated honestly.
 
-More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.github.io/podcasts/conscious-machines/ · Torque & Power — https://ajmcastro.github.io/podcasts/torque-power/ · Enceladus Mission Control — https://ajmcastro.github.io/podcasts/enceladus-mission-control/</description>
+More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.github.io/podcasts/conscious-machines/ · Torque &amp; Power — https://ajmcastro.github.io/podcasts/torque-power/ · Enceladus Mission Control — https://ajmcastro.github.io/podcasts/enceladus-mission-control/</description>
     <language>en</language>
     <copyright>© 2026 Antonio de Castro</copyright>
     <lastBuildDate>Sun, 27 Dec 2026 08:23:10 +0000</lastBuildDate>
@@ -32,7 +32,7 @@ More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.g
       <description>The Memory deep dive promised in Episode 1. A context window is working memory, not memory; episodic, semantic and procedural memory each fail differently; writing is a bet on future salience, retrieval by resemblance misses causal relevance, and forgetting is maintenance — against contradiction, memory poisoning and indiscretion. Plus provenance, calibrated confidence, and the governance question: who decides what an agent keeps, and can the user inspect it, take it, and truly delete it?
 
 —
-More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.github.io/podcasts/conscious-machines/ · Torque & Power — https://ajmcastro.github.io/podcasts/torque-power/ · Enceladus Mission Control — https://ajmcastro.github.io/podcasts/enceladus-mission-control/</description>
+More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.github.io/podcasts/conscious-machines/ · Torque &amp; Power — https://ajmcastro.github.io/podcasts/torque-power/ · Enceladus Mission Control — https://ajmcastro.github.io/podcasts/enceladus-mission-control/</description>
       <pubDate>Sun, 27 Dec 2026 08:23:10 +0000</pubDate>
       <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/agents-unresolved/episodes/what-should-an-agent-remember-2026-12-27.mp3</guid>
       <enclosure url="https://ajmcastro.github.io/podcasts/agents-unresolved/episodes/what-should-an-agent-remember-2026-12-27.mp3" length="14877284" type="audio/mpeg"/>
@@ -47,7 +47,7 @@ More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.g
       <description>Tony and Alex launch Agents, Unresolved with a map of agentic AI's open problems: memory, coordination between agents, distributed coordination with no central controller, evaluation, safety and security, scalability, and integration with complex existing systems — what makes each one hard, and what is at stake academically and industrially.
 
 —
-More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.github.io/podcasts/conscious-machines/ · Torque & Power — https://ajmcastro.github.io/podcasts/torque-power/ · Enceladus Mission Control — https://ajmcastro.github.io/podcasts/enceladus-mission-control/</description>
+More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.github.io/podcasts/conscious-machines/ · Torque &amp; Power — https://ajmcastro.github.io/podcasts/torque-power/ · Enceladus Mission Control — https://ajmcastro.github.io/podcasts/enceladus-mission-control/</description>
       <pubDate>Tue, 22 Dec 2026 22:45:52 +0000</pubDate>
       <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/agents-unresolved/episodes/the-map-agentic-ais-unsolved-problems-2026-12-22.mp3</guid>
       <enclosure url="https://ajmcastro.github.io/podcasts/agents-unresolved/episodes/the-map-agentic-ais-unsolved-problems-2026-12-22.mp3" length="16389188" type="audio/mpeg"/>

@@ -9,7 +9,7 @@
     <atom:link href="https://ajmcastro.github.io/podcasts/enceladus-mission-control/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A rover operations mission on Enceladus, Saturn's ocean moon — lived from inside the mission control room. Each week, Antonio de Castro and his science and flight-operations co-hosts run a working rover mission on the south-polar ice, using Antonio's own Enceladus Mission Control Center simulation as the mission's ground truth: digital-twin rovers, autonomous planning and fault protection, communications delayed by over an hour each way, and a living ice world of erupting vents and spreading fractures. From Earth-side preparation and rehearsal to daily surface operations, autonomous science decisions and the samples that eventually come home — every mechanism is real, running code from the open-source project, explained by the person who built it.
 
-More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.github.io/podcasts/conscious-machines/ · Agents, Unresolved — https://ajmcastro.github.io/podcasts/agents-unresolved/ · Torque & Power — https://ajmcastro.github.io/podcasts/torque-power/</description>
+More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.github.io/podcasts/conscious-machines/ · Agents, Unresolved — https://ajmcastro.github.io/podcasts/agents-unresolved/ · Torque &amp; Power — https://ajmcastro.github.io/podcasts/torque-power/</description>
     <language>en</language>
     <copyright>© 2026 Antonio de Castro</copyright>
     <lastBuildDate>Tue, 29 Dec 2026 08:40:00 +0000</lastBuildDate>
@@ -32,7 +32,7 @@ More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.g
       <description>The pilot: the mission and the moon. Enceladus hides a global ocean under its ice, vented into space through the south-polar tiger stripes — and it sits more than 80 light-minutes from Earth, so no rover there can be driven like a car. Antonio, Science and Flight open in the ops room during a rehearsal gone wrong, then work the real problem: communication windows, the uplink queue, and which decisions a rover may take alone. Introducing the ground system — digital twins, planners, fault protection and the shared hazard map — and the layered-autonomy question the whole mission turns on.
 
 —
-More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.github.io/podcasts/conscious-machines/ · Agents, Unresolved — https://ajmcastro.github.io/podcasts/agents-unresolved/ · Torque & Power — https://ajmcastro.github.io/podcasts/torque-power/</description>
+More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.github.io/podcasts/conscious-machines/ · Agents, Unresolved — https://ajmcastro.github.io/podcasts/agents-unresolved/ · Torque &amp; Power — https://ajmcastro.github.io/podcasts/torque-power/</description>
       <pubDate>Tue, 29 Dec 2026 08:40:00 +0000</pubDate>
       <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/enceladus-mission-control/episodes/why-enceladus-why-rovers-why-autonomy-2026-12-29.mp3</guid>
       <enclosure url="https://ajmcastro.github.io/podcasts/enceladus-mission-control/episodes/why-enceladus-why-rovers-why-autonomy-2026-12-29.mp3" length="13882340" type="audio/mpeg"/>
