@@ -68,9 +68,9 @@ worth remembering as it grows.
 All four shows are listed on Apple Podcasts, Spotify, TuneIn, iHeartRadio,
 Podcast Index and Amazon Music, and carried by the aggregators that read those
 indexes. All four are also on YouTube, submitted by RSS on
-30 December 2026 to Antonio's own channel (Antonio Castro, @AntonioCastro1965)
-with automatic future-episode upload; existing episodes were not uploaded, so
-the YouTube catalogue starts with the next episode of each show. Podcast Addict does not accept content
+30 December 2026 to Antonio's own channel (Antonio Castro, @AntonioCastro1965),
+with the existing episodes uploaded as well and automatic upload of future
+episodes. Podcast Addict does not accept content
 hosted on github.io at all — its support team confirmed this on 30 December
 2026 — so the four shows are not listed there.
 
