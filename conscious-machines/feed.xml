@@ -12,7 +12,7 @@
 More podcasts from Antonio de Castro: Agents, Unresolved — https://ajmcastro.github.io/podcasts/agents-unresolved/ · Torque &amp; Power — https://ajmcastro.github.io/podcasts/torque-power/ · Enceladus Mission Control — https://ajmcastro.github.io/podcasts/enceladus-mission-control/</description>
     <language>en</language>
     <copyright>© 2026 Antonio de Castro</copyright>
-    <lastBuildDate>Wed, 23 Dec 2026 08:06:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 08:00:00 +0000</lastBuildDate>
     <itunes:author>Antonio de Castro</itunes:author>
     <itunes:owner>
       <itunes:name>Antonio de Castro</itunes:name>
@@ -27,6 +27,21 @@ More podcasts from Antonio de Castro: Agents, Unresolved — https://ajmcastro.g
       <title>Conscious Machines</title>
       <link>https://ajmcastro.github.io/podcasts/conscious-machines/</link>
     </image>
+    <item>
+      <title>Building a Mind on Purpose: Should We Try to Make a Conscious Machine?</title>
+      <description>Tony and Alex keep episode four's promise and turn from detection to creation: what happens if we build a system to satisfy the consciousness indicators on purpose? The Goodhart problem, the case for and against deliberate creation — Metzinger's moratorium proposal, Birch's sentience candidates, Anthropic's model welfare programme — and the drift thesis: the indicators may be gathering anyway, as a side effect of ordinary engineering.
+
+—
+More podcasts from Antonio de Castro: Agents, Unresolved — https://ajmcastro.github.io/podcasts/agents-unresolved/ · Torque &amp; Power — https://ajmcastro.github.io/podcasts/torque-power/ · Enceladus Mission Control — https://ajmcastro.github.io/podcasts/enceladus-mission-control/</description>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/conscious-machines/episodes/building-a-mind-on-purpose-should-we-try-to-make-a-conscious-machine-2026-12-30.mp3</guid>
+      <enclosure url="https://ajmcastro.github.io/podcasts/conscious-machines/episodes/building-a-mind-on-purpose-should-we-try-to-make-a-conscious-machine-2026-12-30.mp3" length="15931940" type="audio/mpeg"/>
+      <podcast:transcript url="https://ajmcastro.github.io/podcasts/conscious-machines/transcripts/building-a-mind-on-purpose-should-we-try-to-make-a-conscious-machine-2026-12-30.txt" type="text/plain" language="en" rel="captions"/>
+      <itunes:duration>22:05</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>If a Machine Said It Was Conscious, Would You Believe It?</title>
       <description>Tony and Alex keep episode two's promise: if a machine said it was conscious, what would count as evidence? Failed tests from Turing to mirrors, the Butlin and Long indicator approach and where its theories disagree, lessons from animals, infants and locked-in patients, and the possibility that no decisive test exists.
