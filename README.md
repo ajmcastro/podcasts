@@ -3,13 +3,13 @@
 Four weekly podcasts by Antonio de Castro — AI researcher and engineer at LIACC, University of Porto.
 
 - **Conscious Machines** — consciousness and AGI: does an intelligent machine need to be a conscious one?
-  [Feed](https://ajmcastro.github.io/podcasts/conscious-machines/feed.xml) · [Spotify](https://open.spotify.com/show/16DwBCSEEHAFI33pqWS4E9) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/conscious-machines/id6850897563)
+  [Feed](https://ajmcastro.github.io/podcasts/conscious-machines/feed.xml) · [Spotify](https://open.spotify.com/show/16DwBCSEEHAFI33pqWS4E9) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/conscious-machines/id6850897563) · [YouTube](https://www.youtube.com/playlist?list=PLJ7_Yg2kqTJ0) · [TuneIn](https://tunein.com/podcasts/Science--Technology-News/Conscious-Machines-p4889039/)
 - **Agents, Unresolved** — the unsolved problems of agentic AI: memory, coordination, evaluation, safety.
-  [Feed](https://ajmcastro.github.io/podcasts/agents-unresolved/feed.xml) · [Spotify](https://open.spotify.com/show/2NPUyp39ArLmVm3IbfeVL6) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/agents-unresolved/id6850897896)
+  [Feed](https://ajmcastro.github.io/podcasts/agents-unresolved/feed.xml) · [Spotify](https://open.spotify.com/show/2NPUyp39ArLmVm3IbfeVL6) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/agents-unresolved/id6850897896) · [YouTube](https://www.youtube.com/playlist?list=PLM-3gt3SIVJs) · [TuneIn](https://tunein.com/podcasts/Technology-Podcasts/Agents-Unresolved-p4889040/)
 - **Torque & Power** — how car engines really work, from first principles to Mazda's Skyactiv-G and Skyactiv-D.
-  [Feed](https://ajmcastro.github.io/podcasts/torque-power/feed.xml) · [Spotify](https://open.spotify.com/show/0WBOrHlNAI1s7rw5Qvnxul) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/torque-power/id6853354152)
+  [Feed](https://ajmcastro.github.io/podcasts/torque-power/feed.xml) · [Spotify](https://open.spotify.com/show/0WBOrHlNAI1s7rw5Qvnxul) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/torque-power/id6853354152) · [YouTube](https://www.youtube.com/playlist?list=PLNCOPp2IkQCw) · [TuneIn](https://tunein.com/podcasts/Technology-Podcasts/Torque--Power-p4889041/)
 - **Enceladus Mission Control** — a rover operations mission on Enceladus: autonomy, digital twins and multi-agent systems, told from the ops room.
-  [Feed](https://ajmcastro.github.io/podcasts/enceladus-mission-control/feed.xml) · [Spotify](https://open.spotify.com/show/7BeoG6pBgT6oRH0yHx5Noa) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/enceladus-mission-control/id6853543184)
+  [Feed](https://ajmcastro.github.io/podcasts/enceladus-mission-control/feed.xml) · [Spotify](https://open.spotify.com/show/7BeoG6pBgT6oRH0yHx5Noa) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/enceladus-mission-control/id6853543184) · [YouTube](https://www.youtube.com/playlist?list=PLCyxQ86TUPBc) · [TuneIn](https://tunein.com/podcasts/Science--Technology-News/Enceladus-Mission-Control-p4889042/)
 
 ---
 
