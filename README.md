@@ -68,9 +68,9 @@ worth remembering as it grows.
 All four shows are listed on Apple Podcasts, Spotify, TuneIn, iHeartRadio,
 Podcast Index and Amazon Music, and carried by the aggregators that read those
 indexes. YouTube (RSS ingestion into YouTube Music) is pending the channel's
-verification approval. Podcast Addict rejected the feeds with a generic error
-although they validate and every enclosure is reachable; its support team has
-the diagnostics and a reply is awaited.
+verification approval. Podcast Addict does not accept content
+hosted on github.io at all — its support team confirmed this on 30 December
+2026 — so the four shows are not listed there.
 
 ### Adding a future episode
 
