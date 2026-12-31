@@ -1,6 +1,6 @@
 # Podcasts by Antonio de Castro
 
-Four weekly podcasts by Antonio de Castro — AI researcher and engineer at LIACC, University of Porto.
+Four weekly podcasts by Antonio de Castro — AI Architect and Engineer.
 
 - **Conscious Machines** — consciousness and AGI: does an intelligent machine need to be a conscious one?
   [Feed](https://ajmcastro.github.io/podcasts/conscious-machines/feed.xml) · [Spotify](https://open.spotify.com/show/16DwBCSEEHAFI33pqWS4E9) · [Apple Podcasts](https://podcasts.apple.com/us/podcast/conscious-machines/id6850897563) · [YouTube](https://www.youtube.com/playlist?list=PLJ7_Yg2kqTJ0) · [TuneIn](https://tunein.com/podcasts/Science--Technology-News/Conscious-Machines-p4889039/)
