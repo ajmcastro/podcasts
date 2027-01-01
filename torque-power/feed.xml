@@ -12,7 +12,7 @@
 More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.github.io/podcasts/conscious-machines/ · Agents, Unresolved — https://ajmcastro.github.io/podcasts/agents-unresolved/ · Enceladus Mission Control — https://ajmcastro.github.io/podcasts/enceladus-mission-control/</description>
     <language>en</language>
     <copyright>© 2026 Antonio de Castro</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 22:22:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 08:00:00 +0000</lastBuildDate>
     <itunes:author>Antonio de Castro</itunes:author>
     <itunes:owner>
       <itunes:name>Antonio de Castro</itunes:name>
@@ -27,6 +27,21 @@ More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.g
       <title>Torque &amp; Power</title>
       <link>https://ajmcastro.github.io/podcasts/torque-power/</link>
     </image>
+    <item>
+      <title>Petrol and Diesel: Two Ways to Make the Mixture Burn</title>
+      <description>Episode two is about the fire itself. How a petrol engine prepares a uniform mixture at very nearly 14.7 parts air to one part fuel, holds that recipe because its catalytic converter demands it, meters air through a throttle — and lights it with a single commanded spark, a flame that travels rather than an explosion. And how a diesel does everything the other way round: air alone, compressed in the CX-60 at 15.2:1 into a clearance volume of about 38.5 cubic centimetres until it reaches roughly 600 degrees Celsius, fuel injected into the heat, a short ignition delay, and a two-act burn. Octane versus cetane, and knock as the mirror-image disease of both families. The case-study cars: the MX-5 and CX-5 petrols against the CX-60 and Kodiaq diesels.
+
+—
+More podcasts from Antonio de Castro: Conscious Machines — https://ajmcastro.github.io/podcasts/conscious-machines/ · Agents, Unresolved — https://ajmcastro.github.io/podcasts/agents-unresolved/ · Enceladus Mission Control — https://ajmcastro.github.io/podcasts/enceladus-mission-control/</description>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://ajmcastro.github.io/podcasts/torque-power/episodes/petrol-and-diesel-two-ways-to-make-the-mixture-burn-2027-01-01.mp3</guid>
+      <enclosure url="https://ajmcastro.github.io/podcasts/torque-power/episodes/petrol-and-diesel-two-ways-to-make-the-mixture-burn-2027-01-01.mp3" length="17098635" type="audio/mpeg"/>
+      <podcast:transcript url="https://ajmcastro.github.io/podcasts/torque-power/transcripts/petrol-and-diesel-two-ways-to-make-the-mixture-burn-2027-01-01.txt" type="text/plain" language="en" rel="captions"/>
+      <itunes:duration>35:37</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Inside an Engine: Turning Fire into Motion</title>
       <description>The pilot: what actually happens inside a car engine. The four-stroke cycle in order — intake, compression, power, exhaust — and why each cylinder fires only once every two revolutions; how combustion pressure becomes force on a piston, then torque on a crankshaft; why the output is rotation at all. Marcus and Clara introduce the series' four case-study cars — a Mazda MX-5 1.5 Skyactiv-G, a CX-5 2.5 e-Skyactiv G, a CX-60 3.3 diesel and a Škoda Kodiaq 2.0 TDI — and the questions the season will answer.
